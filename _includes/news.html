@@ -1,0 +1,21 @@
+{% assign news_posts = site.categories.news | sort: "date" | reverse %}
+{% if news_posts.size > 0 %}
+<section id="news" class="row py-2" aria-labelledby="news-heading">
+  <div class="col-md-12">
+    <h2 id="news-heading">News</h2>
+
+    <ul class="list-unstyled mt-3">
+      {% for item in news_posts %}
+        <li class="mb-3">
+          <strong>{{ item.title | escape }}</strong>
+          <span> · </span>
+          <time datetime="{{ item.date | date: '%Y-%m-%d' }}">
+            {{ item.date | date: "%B %Y" }}
+          </time>
+          {{ item.content }}
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endif %}
