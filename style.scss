@@ -103,18 +103,21 @@ span.highlight {
 
 #portrait {
   display: block;
-  width: 240px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 330px;
   height: auto;
-  aspect-ratio: 1 / 1;
-  margin: 0 auto;
-  border-radius: 50%;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: center top;
+  border-radius: 16px;
+  margin: 0 auto;
+}
 
-  /* The top half of the 1440 × 2016 photo is 1008px tall.
-     Cropping 15% from each side makes it 1008px wide, too. */
-  object-view-box: inset(0 15% 50% 15%);
+@media (max-width: 767px) {
+  #portrait {
+    max-width: 220px;
+    margin-bottom: 1.5rem;
+  }
 }
 
 .project-thumbnail-parent {
