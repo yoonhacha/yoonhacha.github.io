@@ -1,0 +1,32 @@
+---
+title: 'The Dilemma of Building Do-It-Yourself (DIY) Tools for Workplace Accessibility'
+date: 2025-04-26 09:26:00 +00:00
+image: /publications/images/project-image.jpg
+image_onhover: /publications/images/project-image-on-hover.jpg
+author: "Yoonha Cha"
+authors: "<strong>Yoonha Cha</strong>, Victoria Jackson, Karina Kohl, Rafael Prikladnicki, André van der Hoek, Stacy M. Branham"
+venue: "CHI 2025"
+bib: |
+  @inproceedings{10.1145/3706598.3713302,
+author = {Cha, Yoonha and Jackson, Victoria and Kohl, Karina and Prikladnicki, Rafael and van der Hoek, Andr{\'e} and Branham, Stacy},
+title = {The Dilemma of Building Do-It-Yourself (DIY) Solutions For Workplace Accessibility},
+year = {2025},
+isbn = {9798400713941},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3706598.3713302},
+doi = {10.1145/3706598.3713302},
+abstract = {Existing commercial and in-house software development tools are often inaccessible to blind and low vision software professionals (BLVSPs), hindering their participation and career growth at work. Building on existing research on Do-It-Yourself (DIY) assistive technologies and customized tools made by programmers, we shed light on the currently unexplored intersection of how DIY tools built and used by BLVSPs support accessible software development. Through semi-structured interviews with 30 BLVSPs, we found that such tools serve many different purposes and are driven by motivations such as desiring to maintain a professional image and a sense of dignity at work. These tools had significant impacts on workplace accessibility and revealed a need for a more centralized community for sharing tools, tips, and tricks. Based on our findings, we introduce the “Double Hacker Dilemma” and highlight a need for developing more effective peer and organizational platforms that support DIY tool sharing.},
+booktitle = {Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems},
+articleno = {47},
+numpages = {17},
+keywords = {software development, accessibility, hacking, Do-It-Yourself (DIY), workplace accessibility, blind and low vision},
+location = {Yokohama, Japan},
+series = {CHI '25}
+}
+links:
+  paper: https://dl.acm.org/doi/full/10.1145/3706598.3713302
+---
+
+We interviewed 30 blind and low vision software professionals about the tools they build to make their workplaces accessible. We call the choice they face the Double Hacker Dilemma: when a tool gets in the way of doing their job, do they file a support ticket that might sit unanswered for months, or build and maintain a workaround themselves? 
+Building their own tools helped participants work independently, but the extra work that made that independence possible often went unseen.
