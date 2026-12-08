@@ -1,6 +1,6 @@
 ---
-title:  ""Game Changer" or "Overenthusiastic Drunk Acquaintance"? Generative AI Use by Blind and Low Vision Software Professionals in the Workplace"
-date:   2026-04-12 09:26:00 +00:00
+title: '"Game Changer" or "Overenthusiastic Drunk Acquaintance"? Generative AI Use by Blind and Low Vision Software Professionals in the Workplace'
+date: 2026-04-12 09:26:00 +00:00
 image: /publications/images/project-image.jpg
 image_onhover: /publications/images/project-image-on-hover.jpg
 author: "Yoonha Cha"
@@ -8,23 +8,24 @@ authors: "<strong>Yoonha Cha</strong>, Victoria Jackson, Lauren Shu, Stacy Branh
 venue: "ICSE 2026"
 bib: |
   @inproceedings{10.1145/3744916.3773172,
-author = {Cha, Yoonha and Jackson, Victoria and Shu, Lauren and Branham, Stacy and van der Hoek, Andr{\'e}},
-title = {"Game Changer" or "Overenthusiastic Drunk Acquaintance"? Generative AI Use by Blind and Low Vision Software Professionals in the Workplace},
-year = {2026},
-isbn = {9798400720253},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3744916.3773172},
-doi = {10.1145/3744916.3773172},
-abstract = {The software development workplace poses numerous technical and collaborative accessibility challenges for blind and low vision software professionals (BLVSPs). Though Generative AI (GenAI) is increasingly adopted within the software development industry and has been a rapidly growing topic of interest in research, to date, the unique perspectives of BLVSPs have yet to be consulted. We report on a qualitative study involving 39 semi-structured interviews with BLVSPs about what the introduction of GenAI has meant for their work. We found that BLVSPs used GenAI for many software development tasks, resulting in benefits such as increased productivity and accessibility. However, significant costs were also accompanied by GenAI use as they were more vulnerable to hallucinations than their sighted colleagues. Sometimes, organizational policies prevented use. Based on our findings, we discuss the higher-risks and higher-returns that BLVSPs had to carefully weigh when deciding whether and when to use GenAI tools for work.},
-booktitle = {Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering},
-pages = {2596–2608},
-numpages = {13},
-keywords = {software development, accessibility, generative AI, workplace accessibility, blind and low vision},
-location = {Rio de Janeiro, Brazil},
-series = {ICSE '26}
-}
+    author = {Cha, Yoonha and Jackson, Victoria and Shu, Lauren and Branham, Stacy and van der Hoek, Andr{\'e}},
+    title = {"Game Changer" or "Overenthusiastic Drunk Acquaintance"? Generative AI Use by Blind and Low Vision Software Professionals in the Workplace},
+    year = {2026},
+    isbn = {9798400720253},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3744916.3773172},
+    doi = {10.1145/3744916.3773172},
+    abstract = {The software development workplace poses numerous technical and collaborative accessibility challenges for blind and low vision software professionals (BLVSPs). Though Generative AI (GenAI) is increasingly adopted within the software development industry and has been a rapidly growing topic of interest in research, to date, the unique perspectives of BLVSPs have yet to be consulted. We report on a qualitative study involving 39 semi-structured interviews with BLVSPs about what the introduction of GenAI has meant for their work. We found that BLVSPs used GenAI for many software development tasks, resulting in benefits such as increased productivity and accessibility. However, significant costs were also accompanied by GenAI use as they were more vulnerable to hallucinations than their sighted colleagues. Sometimes, organizational policies prevented use. Based on our findings, we discuss the higher-risks and higher-returns that BLVSPs had to carefully weigh when deciding whether and when to use GenAI tools for work.},
+    booktitle = {Proceedings of the 2026 IEEE/ACM 48th International Conference on Software Engineering},
+    pages = {2596–2608},
+    numpages = {13},
+    keywords = {software development, accessibility, generative AI, workplace accessibility, blind and low vision},
+    location = {Rio de Janeiro, Brazil},
+    series = {ICSE '26}
+  }
 links:
   paper: https://dl.acm.org/doi/full/10.1145/3744916.3773172
 ---
-Brief description of another project.
+
+We interviewed 39 blind and low vision software professionals about how they use generative AI at work. Participants described how AI made some development tasks more accessible, how they decided when they could trust an answer, and how workplace policies shaped which tools they could use.
