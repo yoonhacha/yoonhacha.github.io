@@ -1,0 +1,52 @@
+---
+layout: default
+title: CV / Résumé
+permalink: /cv/
+---
+
+<section class="my-4">
+  <h1>CV / Résumé</h1>
+
+  <p><strong>Yoonha Cha</strong> · PhD candidate in Informatics, UC Irvine</p>
+  <p>
+    I study developer experience, accessibility, and how teams use AI
+    in software development.
+  </p>
+
+  {% assign downloads = site.static_files | map: "path" %}
+
+  {% if downloads contains "/files/yoonha-cha-resume.pdf" %}
+    <p>
+      <a href="{{ '/files/yoonha-cha-resume.pdf' | relative_url }}">
+        Download my industry résumé (PDF)
+      </a>
+    </p>
+  {% endif %}
+
+  {% if downloads contains "/files/yoonha-cha-cv.pdf" %}
+    <p>
+      <a href="{{ '/files/yoonha-cha-cv.pdf' | relative_url }}">
+        Download my academic CV (PDF)
+      </a>
+    </p>
+  {% endif %}
+
+  <h2 class="mt-4">Experience</h2>
+  <p>
+    <strong>Research Intern, Microsoft Research</strong> · Summer 2026<br>
+    <a href="{{ '/work-experience/' | relative_url }}">
+      Read about my internship study
+    </a>
+  </p>
+
+  <h2 class="mt-4">Selected recognition</h2>
+  <ul>
+    <li>Honorable Mention, CHI 2025</li>
+    <li>Distinguished Paper Award, CHASE 2024</li>
+  </ul>
+
+  <p>
+    <a href="{{ '/publications/' | relative_url }}">View publications</a> ·
+    <a href="mailto:yoonha.cha@uci.edu">Email me</a>
+  </p>
+</section>
