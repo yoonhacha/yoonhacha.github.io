@@ -323,3 +323,28 @@ span.highlight {
     width: 100%;
   }
 }
+
+/* Let the bio wrap beside the portrait and continue below it. */
+#bio.bio-with-photo {
+  display: flow-root;
+  padding: 2rem !important;
+}
+
+#bio.bio-with-photo #portrait {
+  float: left;
+  width: 32%;
+  max-width: 265px;
+  margin: 0 2rem 1rem 0;
+}
+
+@media (max-width: 767.98px) {
+  #bio.bio-with-photo {
+    padding: 1.25rem !important;
+  }
+
+  #bio.bio-with-photo #portrait {
+    width: 34%;
+    max-width: 150px;
+    margin: 0 1rem 0.75rem 0;
+  }
+}
