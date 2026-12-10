@@ -1,199 +1,325 @@
 ---
 ---
 
-//
-// IMPORTS
-//
-
 @import "reset";
 @import "variables";
-// Syntax highlighting @import is at the bottom of this file
 
-/**************/
-/* BASE RULES */
-/**************/
+/* Colors and typography */
+
+:root {
+  --mint: #e0f5ef;
+  --mint-light: #f5fbf9;
+  --lavender: #eeebfb;
+  --teal: #115e56;
+  --purple: #51447c;
+  --ink: #202c30;
+  --muted: #495b60;
+  --line: #d8e3e1;
+  --white: #ffffff;
+  --site-font: "Lato", Verdana, Helvetica, sans-serif;
+}
+
 html {
-  font-size: 1em;
+  font-size: 100%;
 }
 
-a {
-  color: #1772d0;
-  text-decoration: none;
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-display: auto;
+body {
+  min-height: 100vh;
+  background-color: var(--white);
+  color: var(--ink);
+  font-family: var(--site-font);
+  font-size: $font-size-normal;
+  line-height: 1.6;
 }
 
-a:focus,
-a:hover {
-  color: #f09228;
-  text-decoration: none;
+body .container-fluid {
+  max-width: 1000px;
 }
 
 p {
-  margin-block-start: $font-size-normal;
-  margin-block-end: $font-size-normal;
+  margin: 0 0 1rem;
+}
+
+strong {
+  font-weight: 700;
 }
 
 em {
   font-style: italic;
 }
 
-body,
-td,
-th,
-tr,
-p {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: $font-size-normal;
-  font-display: auto;
-}
-
-strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: $font-size-normal;
-  font-display: auto;
-  font-weight: bold;
-}
-
-h2 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 1.75rem;
-  font-display: auto;
-  font-weight: normal;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
-}
-
+h1,
+h2,
 h3 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: $font-size-normal;
+  color: var(--ink);
+  font-family: var(--site-font);
   font-weight: 700;
-  font-display: auto;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
+  line-height: 1.25;
 }
 
 h1 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
+  margin: 0 0 1rem;
   font-size: 2.5rem;
-  font-weight: normal;
-  font-display: auto;
-  text-align: center;
-  padding: 0px;
-  margin-block-start: 10px;
-  margin-block-end: 10px;
-  margin-left: 0px;
-  margin-right: 0px;
-
 }
 
-.fade {
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.6rem;
 }
 
-span.highlight {
-  background-color: #ffffd0;
+h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
 }
 
-// Website specific
+a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+a:hover,
+a:focus {
+  color: var(--purple);
+  text-decoration: underline;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--purple);
+  outline-offset: 3px;
+}
+
+::selection {
+  background-color: var(--lavender);
+  color: var(--ink);
+}
+
+/* Top navigation */
+
+.navbar.bg-light {
+  background-color: var(--mint-light) !important;
+  border-bottom: 1px solid var(--line);
+}
+
+.navbar.sticky-top {
+  z-index: 1020 !important;
+}
+
+.navbar .navbar-collapse {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  color: var(--teal);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.navbar-light .navbar-nav .active > .nav-link,
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link:focus {
+  color: var(--purple);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+/* Homepage introduction.
+   The second selector matches the original homepage markup. */
+
+.profile-intro,
+.container-fluid > .row.flex-column-reverse.flex-md-row {
+  align-items: flex-start;
+  margin: 1.5rem 0 2.5rem;
+  padding: 2rem 1.25rem !important;
+  background-color: var(--mint);
+  border-radius: 1.25rem;
+}
+
+#bio h1 {
+  margin: 0 0 0.35rem;
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.08;
+  text-align: left;
+}
+
+#bio p {
+  margin: 0 0 0.95rem;
+}
+
+#bio p:last-child {
+  margin-bottom: 0;
+}
+
+#bio .text-justify,
+.publication .project-description .text-justify {
+  text-align: left !important;
+}
+
+/* Portrait.
+   The second percentage controls the vertical crop.
+   Use 0% to show the very top of the original photo. */
 
 #portrait {
   display: block;
   width: 100%;
-  max-width: 330px;
+  max-width: 265px;
   height: auto;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center top;
-  border-radius: 16px;
+  object-position: 50% 20%;
+  box-sizing: border-box;
   margin: 0 auto;
+  border: 5px solid var(--white);
+  border-radius: 50%;
 }
 
-@media (max-width: 767px) {
-  #portrait {
-    max-width: 220px;
-    margin-bottom: 1.5rem;
-  }
+/* Section headings and anchor navigation */
+
+#news,
+#publications {
+  scroll-margin-top: 5rem;
 }
 
-.project-thumbnail-parent {
-  display: grid;
-  grid-template-columns: 1fr;
-  justify-content: center;
-  align-items: center;
+#news h2,
+#publications h2 {
+  display: block;
+  margin: 0 0 0.5rem;
+  padding: 0.55rem 1rem;
+  background-color: var(--lavender);
+  color: var(--purple);
+  border-radius: 0.5rem;
+  font-size: 1.5rem;
+}
 
-  .project-thumbnail {
-    width: auto; 
-    height: auto; 
-    max-width: 100%;
-    
-    grid-row-start: 1;
-    grid-column-start: 1;
+/* News */
 
-    &.pre-hover {
-      z-index:2;
-    }
-    &.post-hover {
-      z-index:1;
-    }
+#news {
+  margin-bottom: 1.5rem;
+}
 
-    // @include media-breakpoint-down(sm) {
-    //   max-width: 75%;
-    // }
-  }
+#news ul {
+  margin-bottom: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+#news li {
+  padding: 0 0 0.85rem;
+  border-bottom: 1px solid var(--line);
+}
+
+#news li:last-child {
+  border-bottom: 0;
+}
+
+#news time {
+  color: var(--purple);
+}
+
+#news li p {
+  margin: 0.25rem 0 0;
+}
+
+/* Publications */
+
+.publication {
+  margin-inline: 0;
+  border-bottom: 1px solid var(--line);
 }
 
 .project-description {
-  padding-top: 0.75rem;
-  padding-bottom: 0.75rem;
-  padding-left: 1.5rem;
+  min-width: 0;
+  padding: 0.75rem 1rem 0.75rem 1.5rem;
 }
 
-body {
-  min-height: 100vh;
+.publication h3 {
+  display: inline;
+  font-size: 1.15rem;
+  line-height: 1.4;
 }
 
-.modal-dialog{
-  max-width: 850px;   
+.publication .authors {
+  color: var(--muted);
 }
 
-// Publications
-
-.publication {
-  .authors {
-    a {
-      color: #000000;
-    }
-    a:focus,
-    a:hover {
-      color: #f09228;
-      text-decoration: none;
-    }
-  }
+.publication .project-description p {
+  margin: 0.65rem 0 0;
 }
 
-// Bootstrap-specific
+.publication .project-description p:empty {
+  display: none;
+}
 
-body {
-  div.container-fluid {
-    max-width: 1000px;
-  }
+/* Stack the two publication images for the existing hover effect. */
+
+.project-thumbnail-parent {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  justify-items: center;
+}
+
+.project-thumbnail {
+  grid-area: 1 / 1;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+}
+
+.project-thumbnail.pre-hover {
+  z-index: 2;
+}
+
+.project-thumbnail.post-hover {
+  z-index: 1;
+}
+
+/* Citation dialog and shared styles */
+
+.modal-dialog {
+  max-width: 850px;
+}
+
+.code {
+  background-color: var(--mint-light);
+  overflow-wrap: anywhere;
 }
 
 .font-small {
   font-size: $font-size-small;
 }
 
-// Settled on moving the import of syntax highlighting to the bottom of the CSS
-// ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
-//@import "highlights";
-//@import "svg-icons";
+span.highlight {
+  background-color: var(--lavender);
+  color: var(--ink);
+}
 
-.code {
-  // @extend .text-monospace;
-  background-color: #f8f8f8;
+/* Phones and narrow screens */
+
+@media (max-width: 767.98px) {
+  .profile-intro,
+  .container-fluid > .row.flex-column-reverse.flex-md-row {
+    margin: 1rem 0 1.75rem;
+    padding: 1.5rem 0.25rem !important;
+  }
+
+  #portrait {
+    max-width: 185px;
+    margin: 0 auto 1.25rem;
+  }
+
+  #bio h1 {
+    font-size: 2.25rem;
+  }
+
+  .project-description {
+    padding: 0.75rem;
+  }
+
+  .project-thumbnail {
+    max-width: 220px;
+    width: 100%;
+  }
 }
