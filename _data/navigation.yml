@@ -8,3 +8,9 @@
 - name: Publications
   link: /publications/
   highlight: true
+- name: Projects
+  link: /projects/
+  highlight: true
+- name: CV / Résumé
+  link: /cv/
+  highlight: true
