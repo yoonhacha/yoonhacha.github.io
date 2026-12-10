@@ -4,49 +4,53 @@ title: CV / Résumé
 permalink: /cv/
 ---
 
-<section class="my-4">
-  <h1>CV / Résumé</h1>
+<section class="cv-page">
+  <header class="cv-header">
+    <h1>CV / Résumé</h1>
+    <p><strong>Yoonha Cha</strong> · PhD Candidate in Informatics, UC Irvine</p>
 
-  <p><strong>Yoonha Cha</strong> · PhD candidate in Informatics, UC Irvine</p>
-  <p>
-    I study developer experience, accessibility, and how teams use AI
-    in software development.
-  </p>
+    {% assign files = site.static_files | map: "path" %}
+    <div class="cv-downloads">
+      {% if files contains "/files/yoonha-cha-resume.pdf" %}
+        <a href="{{ '/files/yoonha-cha-resume.pdf' | relative_url }}" download>
+          Download industry résumé (PDF)
+        </a>
+      {% endif %}
 
-  {% assign downloads = site.static_files | map: "path" %}
+      {% if files contains "/files/yoonha-cha-cv.pdf" %}
+        <a href="{{ '/files/yoonha-cha-cv.pdf' | relative_url }}" download>
+          Download academic CV (PDF)
+        </a>
+      {% endif %}
+    </div>
+  </header>
 
-  {% if downloads contains "/files/yoonha-cha-resume.pdf" %}
+  <h2>Selected highlights</h2>
+
+  <article>
+    <h3>When does AI save an engineering team time?</h3>
     <p>
-      <a href="{{ '/files/yoonha-cha-resume.pdf' | relative_url }}">
-        Download my industry résumé (PDF)
-      </a>
+      At Microsoft Research, I interviewed 30 engineers, engineering managers,
+      and product managers about how AI changed their work. I traced what
+      happened after an individual task sped up, including the review and
+      coordination teams still needed to do before they could ship a change.
     </p>
-  {% endif %}
+  </article>
 
-  {% if downloads contains "/files/yoonha-cha-cv.pdf" %}
+  <article>
+    <h3>Making Jira discussions easier to follow</h3>
     <p>
-      <a href="{{ '/files/yoonha-cha-cv.pdf' | relative_url }}">
-        Download my academic CV (PDF)
-      </a>
+      In my doctoral research, I studied how blind and low vision software
+      professionals follow discussions when teammates share visual information
+      on screen. I worked with a blind software engineer, developers, and
+      researchers to build a tool that lets participants track Jira ticket
+      changes during a meeting and review them afterward.
     </p>
-  {% endif %}
-
-  <h2 class="mt-4">Experience</h2>
-  <p>
-    <strong>Research Intern, Microsoft Research</strong> · Summer 2026<br>
-    <a href="{{ '/work-experience/' | relative_url }}">
-      Read about my internship study
-    </a>
-  </p>
-
-  <h2 class="mt-4">Selected recognition</h2>
-  <ul>
-    <li>Honorable Mention, CHI 2025</li>
-    <li>Distinguished Paper Award, CHASE 2024</li>
-  </ul>
+  </article>
 
   <p>
-    <a href="{{ '/publications/' | relative_url }}">View publications</a> ·
-    <a href="mailto:yoonha.cha@uci.edu">Email me</a>
+    My research has received a <strong>CHI 2025 Honorable Mention</strong>
+    and a <strong>CHASE 2024 Distinguished Paper Award</strong>.
+    <a href="{{ '/publications/' | relative_url }}">Explore my publications</a>.
   </p>
 </section>
