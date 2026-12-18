@@ -8,9 +8,13 @@
 - name: Projects
   link: /projects/
   highlight: true
+- name: Awards
+  link: /awards/
+  highlight: true
 - name: Publications
   link: /publications/
   highlight: true
 - name: CV / Résumé
   link: /cv/
   highlight: true
+  
