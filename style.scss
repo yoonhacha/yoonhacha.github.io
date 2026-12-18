@@ -393,3 +393,39 @@ span.highlight {
     min-width: auto;
   }
 }
+
+/* ======================================
+   CONSISTENT PAGE HEADERS
+   Projects, Publications, Awards, CV
+   ====================================== */
+
+html {
+  scrollbar-gutter: stable;
+}
+
+/* Consistent spacing below navigation */
+
+.container-fluid > section.my-4,
+.container-fluid > .cv-page,
+.container-fluid > #awards,
+.container-fluid > .row:first-child:has(> #publications) {
+  margin-top: 1.5rem !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+/* Consistent title typography and alignment */
+
+.container-fluid > section.my-4 > h1,
+.cv-header > h1,
+.container-fluid > #awards > h1,
+.container-fluid > .row:first-child #publications h2 {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  background: transparent;
+  color: var(--ink);
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  text-align: left;
+}
