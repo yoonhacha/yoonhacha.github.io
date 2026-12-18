@@ -4,141 +4,228 @@ title: Awards & Honors
 permalink: /awards/
 ---
 
-<section id="awards" class="awards-page">
+<style>
+  #awards {
+    margin: 2rem auto;
+    line-height: 1.45;
+  }
 
-  <h2>Fellowships &amp; Academic Honors</h2>
+  #awards h1 {
+    font-size: clamp(1.9rem, 4vw, 2.5rem);
+    letter-spacing: -0.035em;
+    margin-bottom: 1.25rem;
+  }
 
-  <div class="award-entry">
-    <div class="award-year">2026</div>
-    <div class="award-details">
-      <h3>Fletcher Jones Fellowship — Honorable Mention</h3>
-      <p class="award-venue">
-        University of California, Irvine
-      </p>
-      <p>
-        Received an Honorable Mention in a campus-wide
-        dissertation completion fellowship competition
-        for which each academic school may nominate only
-        one doctoral student.
-      </p>
-      <p>
-        <a href="https://grad.uci.edu/fellowships/fletcher-jones-fellowship-i/">
-          About the fellowship
-        </a>
-      </p>
-    </div>
+  .honor-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .honor-panel {
+    --accent: var(--teal);
+    --rule: #b4ded3;
+    background: var(--mint);
+    padding: 1.35rem 1.5rem;
+    border-radius: 1.1rem;
+  }
+
+  .honor-panel.papers {
+    --accent: var(--purple);
+    --rule: #d1c9ec;
+    background: var(--lavender);
+  }
+
+  #awards h2 {
+    color: var(--accent);
+    font-size: 1.35rem;
+    margin: 0 0 1rem;
+  }
+
+  #awards article + article {
+    border-top: 1px solid var(--rule);
+    padding-top: 0.9rem;
+    margin-top: 0.9rem;
+  }
+
+  #awards h3 {
+    margin: 0.25rem 0;
+    font-size: 1.08rem;
+  }
+
+  #awards p {
+    margin: 0;
+    font-size: 0.96rem;
+  }
+
+  #awards .source {
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+  }
+
+  #awards a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  #awards a:hover {
+    color: var(--ink);
+  }
+
+  #awards .reviewing {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+    padding: 1rem 1.5rem;
+    background: #f5f6fb;
+    border-radius: 1rem;
+  }
+
+  #awards .reviewing h2 {
+    color: var(--ink);
+    font-size: 1.08rem;
+    margin: 0;
+  }
+
+  #awards .reviewing p {
+    color: var(--purple);
+    font-weight: 700;
+  }
+
+  @media (max-width: 767px) {
+    .honor-grid {
+      grid-template-columns: 1fr;
+    }
+
+    #awards {
+      margin: 1.25rem auto;
+    }
+
+    #awards .honor-panel,
+    #awards .reviewing {
+      padding: 1.1rem;
+    }
+  }
+</style>
+
+<main id="awards">
+
+  <h1>Awards &amp; Honors</h1>
+
+  <div class="honor-grid">
+
+    <!-- Fellowships and Academic Honors -->
+
+    <section class="honor-panel">
+
+      <h2>Fellowships &amp; Academic Honors</h2>
+
+      <article>
+        <p class="source">UC Irvine · 2026</p>
+
+        <h3>
+          <a href="https://grad.uci.edu/fellowships/fletcher-jones-fellowship-i/">
+            Fletcher Jones Fellowship
+          </a>
+          — Honorable Mention
+        </h3>
+
+        <p>
+          Each school at UC Irvine may nominate one doctoral
+          student for this dissertation completion fellowship.
+        </p>
+      </article>
+
+      <article>
+        <p class="source">UC Irvine · 2026</p>
+
+        <h3>
+          Roberta Ellen Lamb Endowed Memorial Fellowship
+        </h3>
+      </article>
+
+      <article>
+        <p class="source">UC Irvine · 2024</p>
+
+        <h3>
+          Rosalva Gallardo Valencia Fellowship in
+          Software Engineering
+        </h3>
+      </article>
+
+      <article>
+        <p class="source">Korea University · 2018–2020</p>
+
+        <h3>Semester High Honors</h3>
+
+        <p>
+          Fall 2018, Spring 2019, Fall 2019, and Fall 2020
+        </p>
+      </article>
+
+    </section>
+
+    <!-- Research Awards and Nominations -->
+
+    <section class="honor-panel papers">
+
+      <h2>Research Awards &amp; Nominations</h2>
+
+      <article>
+        <p class="source">CHI · 2025</p>
+
+        <h3>Best Paper Honorable Mention</h3>
+
+        <p>
+          <a href="https://doi.org/10.1145/3706598.3713302">
+            The Dilemma of Building Do-It-Yourself (DIY)
+            Tools for Workplace Accessibility
+          </a>
+        </p>
+      </article>
+
+      <article>
+        <p class="source">ASSETS · 2024</p>
+
+        <h3>Best Paper Nominee</h3>
+
+        <p>
+          <a href="https://doi.org/10.1145/3663548.3675622">
+            Intersecting Liminality: Acquiring a Smartphone
+            as a Blind or Low Vision Older Adult
+          </a>
+        </p>
+      </article>
+
+      <article>
+        <p class="source">CHASE · 2024</p>
+
+        <h3>Distinguished Paper Award</h3>
+
+        <p>
+          <a href="https://doi.org/10.1145/3641822.3641872">
+            Understanding the Career Mobility of Blind
+            and Low Vision Software Professionals
+          </a>
+        </p>
+      </article>
+
+    </section>
+
   </div>
 
-  <div class="award-entry">
-    <div class="award-year">2026</div>
-    <div class="award-details">
-      <h3>Roberta Ellen Lamb Endowed Memorial Fellowship</h3>
-      <p class="award-venue">
-        University of California, Irvine
-      </p>
-    </div>
-  </div>
+  <!-- Academic Service Recognition -->
 
-  <div class="award-entry">
-    <div class="award-year">2024</div>
-    <div class="award-details">
-      <h3>Rosalva Gallardo Valencia Fellowship in Software Engineering</h3>
-      <p class="award-venue">
-        University of California, Irvine
-      </p>
-    </div>
-  </div>
+  <section class="reviewing">
+    <h2>Special Recognition for Outstanding Reviews</h2>
+    <p>CHI 2025 &amp; 2026</p>
+  </section>
 
-  <div class="award-entry">
-    <div class="award-year">2018–2020</div>
-    <div class="award-details">
-      <h3>Semester High Honors</h3>
-      <p class="award-venue">
-        Korea University
-      </p>
-      <p>
-        Fall 2018, Spring 2019, Fall 2019, and Fall 2020
-      </p>
-    </div>
-  </div>
-
-
-  <h2>Research Awards &amp; Recognition</h2>
-
-  <div class="award-entry">
-    <div class="award-year">2025</div>
-    <div class="award-details">
-      <h3>Best Paper Honorable Mention</h3>
-      <p class="award-venue">
-        ACM CHI Conference on Human Factors in Computing
-        Systems (CHI 2025)
-      </p>
-      <p>
-        <a href="https://doi.org/10.1145/3706598.3713302">
-          The Dilemma of Building Do-It-Yourself (DIY)
-          Tools for Workplace Accessibility
-        </a>
-      </p>
-    </div>
-  </div>
-
-  <div class="award-entry">
-    <div class="award-year">2024</div>
-    <div class="award-details">
-      <h3>Best Paper Nominee</h3>
-      <p class="award-venue">
-        ACM SIGACCESS Conference on Computers and
-        Accessibility (ASSETS 2024)
-      </p>
-      <p>
-        <a href="https://doi.org/10.1145/3663548.3675622">
-          Intersecting Liminality: Acquiring a Smartphone
-          as a Blind or Low Vision Older Adult
-        </a>
-      </p>
-    </div>
-  </div>
-
-  <div class="award-entry">
-    <div class="award-year">2024</div>
-    <div class="award-details">
-      <h3>Distinguished Paper Award</h3>
-      <p class="award-venue">
-        IEEE/ACM International Conference on Cooperative
-        and Human Aspects of Software Engineering (CHASE 2024)
-      </p>
-      <p>
-        <a href="https://doi.org/10.1145/3641822.3641872">
-          Understanding the Career Mobility of Blind and
-          Low Vision Software Professionals
-        </a>
-      </p>
-    </div>
-  </div>
-
-
-  <h2>Academic Service &amp; Recognition</h2>
-
-  <div class="award-entry">
-    <div class="award-year">2026</div>
-    <div class="award-details">
-      <h3>Special Recognition for Outstanding Reviews</h3>
-      <p class="award-venue">
-        ACM CHI Conference on Human Factors in Computing
-        Systems (CHI 2026)
-      </p>
-    </div>
-  </div>
-
-  <div class="award-entry">
-    <div class="award-year">2025</div>
-    <div class="award-details">
-      <h3>Special Recognition for Outstanding Reviews</h3>
-      <p class="award-venue">
-        ACM CHI Conference on Human Factors in Computing
-        Systems (CHI 2025)
-      </p>
-    </div>
-  </div>
-
-</section>
+</main>
