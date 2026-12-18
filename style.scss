@@ -429,3 +429,58 @@ html {
   letter-spacing: -0.025em;
   text-align: left;
 }
+
+/* ======================================
+   UNIFIED MINT GREEN PAGE HEADERS
+   ====================================== */
+
+#news:first-child {
+  margin-top: 1.5rem;
+  padding-top: 0 !important;
+}
+
+/* Consistent title boxes across all pages */
+
+.container-fluid > section.my-4 > h1,
+.cv-header > h1,
+.container-fluid > #awards > h1,
+#news #news-heading,
+body .container-fluid .row #publications h2,
+.container-fluid > .row:first-child #publications h2 {
+  display: block;
+  margin: 0 0 1.5rem;
+  padding: 0.65rem 1rem;
+  background: var(--mint);
+  color: var(--teal);
+  border-radius: 0.8rem;
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+
+/* Consistent News spacing */
+
+.container-fluid > #news:first-child ul {
+  margin-top: 0 !important;
+}
+
+/* Consistent Publications spacing */
+
+.container-fluid > .row:first-child ~ .publication .project-description {
+  padding-inline: 0;
+}
+
+.container-fluid > .row:first-child + .publication,
+.container-fluid > .row:first-child + .publication .project-description {
+  padding-top: 0 !important;
+}
+
+.container-fluid > .row:first-child ~ .publication h3 {
+  display: block;
+  margin: 0;
+}
+
+.container-fluid > .row:first-child ~ .publication h3 + br {
+  display: none;
+}
