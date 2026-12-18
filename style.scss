@@ -348,3 +348,48 @@ span.highlight {
     margin: 0 1rem 0.75rem 0;
   }
 }
+
+/* Awards section refinements */
+
+.awards-page h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.awards-page h2:first-child {
+  margin-top: 0;
+}
+
+.award-year {
+  min-width: 115px;
+  text-align: center;
+}
+
+.award-details h3 {
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.award-details p {
+  line-height: 1.6;
+}
+
+.award-details a {
+  color: var(--purple);
+  font-weight: 400;
+}
+
+.award-details a:hover {
+  color: var(--teal);
+}
+
+.award-entry {
+  padding: 1.25rem 1rem;
+}
+
+@media (max-width: 767px) {
+  .award-year {
+    min-width: auto;
+  }
+}
