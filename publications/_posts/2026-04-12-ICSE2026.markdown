@@ -28,4 +28,4 @@ links:
   paper: https://dl.acm.org/doi/full/10.1145/3744916.3773172
 ---
 
-We interviewed 39 blind and low vision software professionals about how they use generative AI at work. Participants described how AI made some development tasks more accessible, how they decided when they could trust an answer, and how workplace policies shaped which tools they could use.
+In 39 semi-structured interviews, we asked blind and low vision software professionals how they use generative AI at work. Participants described when AI made development tasks more accessible and how they checked answers they could not easily verify visually.
