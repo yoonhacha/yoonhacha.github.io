@@ -5,7 +5,7 @@ image: /publications/images/project-image.jpg
 image_onhover: /publications/images/project-image-on-hover.jpg
 author: "Yoonha Cha"
 authors: "<strong>Yoonha Cha</strong>, Victoria Jackson, Lauren Shu, Stacy Branham, André van der Hoek"
-venue: "ICSE 2026"
+venue: "ICSE"
 bib: |
   @inproceedings{10.1145/3744916.3773172,
     author = {Cha, Yoonha and Jackson, Victoria and Shu, Lauren and Branham, Stacy and van der Hoek, Andr{\'e}},
