@@ -3,6 +3,9 @@
 <div class="row py-2">
     <div class="col-md-12" id="publications">
         <h2>Selected Publications</h2>
+        {% if page.url == '/publications/' %}
+        <p>You can find my full list of publications on <a href="https://scholar.google.com/citations?user=x9di278AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+        {% endif %}
     </div>
 </div>
 {% for post in publication_posts %}
