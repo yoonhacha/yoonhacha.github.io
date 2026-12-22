@@ -8,7 +8,9 @@
 {% for post in publication_posts %}
 <div class="row py-2 publication">
     <div class="col-12 project-description">
-        <h3>{{post.title}}</h3>
+        <h3>
+            {% if post.award %}<span role="img" aria-label="{{ post.award | escape }}" title="{{ post.award | escape }}" style="font-size: 0.85em;">🏆</span> {% endif %}{{ post.title }}
+        </h3>
         <br>
         <div class="authors">
             {{post.authors}}
